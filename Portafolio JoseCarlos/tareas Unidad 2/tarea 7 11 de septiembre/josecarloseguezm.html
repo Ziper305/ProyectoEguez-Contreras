@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- tablas ,table, tr para filas, td para celdas-->
+     <!-- unir celdas con colspan, rowspan-->
+      <h2>ejemplos tablas y formularios</h2>
+      <table border="1">
+        <!--crear fila-->
+        <tr>
+            <td colspan="3">A</td>
+            <td>C</td>
+            <td>D</td>
+        </tr>
+        <tr>
+            <td rowspan="2">F</td>
+            <td>G</td>
+            <td>H</td>
+            <td colspan="2">I J K</td>
+        </tr>
+        <tr>
+            <td>L</td>
+            <td>M</td>
+            <td>N</td>
+            <td>O</td>
+        </tr>
+      </table>
+      <!--formularios-->
+      <!-- action: define la direccion de envio de la informacion-->
+       <!-- method: define el metodo a utilizar para enviar la informacion-->
+        <!-- get, post, put, patch y delete-->
+         <form action="../../../../Working%20files/Jose%20Carlos%20Eguez%20Mariscal/U2%20-%20PRACTICA%20TABLE%20-%20FORMS/registardatos.php" method="post">
+            <label for="">Registro</label><br>
+            <input type="text"><br>
+            <label for="">Hoja de vida</label><br>
+            <textarea name="" id=""></textarea><br>
+            <label for="">Universidad</label><br>
+            <select name="" id="">
+                <option value="">Universidad del valle</option>
+                <option value="">Universidad Evangelica</option>
+                <option value="">Universidad Privada de Santa Cruz</option>
+            </select><br><br>
+            <!-- tipos de inputs-->
+             <label for="">ingrese su nombre</label><br>
+             <input type="text"><br><br>
+             <label for="">Digite su contraseña</label><br>
+             <input type="password"><br><br>
+             <label for="">Escriba su correo</label><br>
+             <input type="email"><br><br>
+             <label for="">ingrese un numero PIN</label><br>
+             <input type="number"><br><br>
+             <label for="">Numero de telefono</label><br>
+             <input type="tel"><br><br>
+             <label for="">Ingrese URL</label><br>
+             <input type="url"><br><br>
+             <label for="">Ingrese busqueda</label><br>
+             <input type="search"><br><br>
+             <label for="">ingrese fecha</label><br>
+             <input type="date"><br><br>
+             <label for="">ingrese la hora</label><br>
+             <input type="time"><br><br>
+             <label for="">Escriba la fecha y hora</label><br>
+             <input type="datetime-local"><br><br>
+             <label for="">ingrese el mes y el año</label><br>
+             <input type="month"><br><br>
+             <label for="">ingrese una opcion</label><br>
+             <input type="radio"><br><br>
+             <label for="">ingrese alguna opcion </label><br>
+             <input type="checkbox"><br><br>
+             <label for="">Suba un archivo</label><br>
+             <input type="file"><br><br>
+             <label for="">seleccione un color</label><br>
+             <input type="color"><br><br>
+             <label for="">Control deslizante</label><br>
+             <input type="range"><br><br>
+             <label for="">Ingrese un dato oculto</label><br>
+             <input type="hidden"><br><br>
+             <label for="">Enviar un formulario</label><br>
+             <input type="submit"><br><br>
+             <label for="">Reinicio del formulario</label><br>
+             <input type="reset"><br><br>
+             <label for="">Boton generico</label><br>
+             <input type="button"><br><br>
+             <label for="">Boton de envio con imagen</label><br>
+             <input type="image"><br><br>
+            <br>
+            <input type="submit" value="Enviar datos"><br>
+         </form>
+    </body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--etiqueta style para colocar reglas CSS-->
+    <style>
+        table {
+            background-color: seagreen;
+        }
+
+        input {
+            color: rgb(0, 80, 80);
+            background-color: rgb(86, 253, 128);
+        }
+
+        #titulo1 {
+            color: aliceblue;
+            background-color: black;
+        }
+
+        #titulo2 {
+            color: magenta;
+            background-color: gold;
+
+        }
+        #primerpoema{
+            color: khaki;
+            background-color: midnightblue;
+
+        }
+        #clase1{
+            color:indigo
+        }
+        .poema2{
+            color: honeydew;
+            background-color: black;
+        }
+        .clase2{
+            color:aliceblue
+        }
+        #areatexto1{
+            color: darkmagenta;
+            background-color: lightgray;
+        }
+        form{
+            background-color: rgb(107, 136, 2);
+            width:250px;
+        }
+        #entrada1{
+            color: red;
+            background-color: lightblue;
+        }
+        .entrada2{
+            color: lawngreen;
+            background-color: maroon;
+        }
+    </style>
+</head>
+
+<body>
+    <!--css en el html-->
+    <!--
+      1:utilizando el atributo style  
+    -->
+    <h2 style="color:darkblue; background-color:rgb(255, 222, 139);">Incluyendo CSS al HTML</h2>
+    <h3 style="color: salmon; background-color:gray;">Tabla de poemas</h3>
+    <table border="2">
+        <tr>
+            <td id="titulo1">Poemas</td>
+            <td id="titulo2">Selector</td>
+        </tr>
+        <tr>
+            <td id="primerpoema">
+                Cuando tus manos salen, amor, hacia las mías,
+                ¿qué me traen volando?
+                ¿Por qué se detuvieron en mi boca,
+                súbitamente,
+                por qué las reconozco
+                como si hubiera nacido de ellas?
+            </td>
+            <td id="clase1">
+                por id: primerpoema
+            </td>
+        </tr>
+        <tr>
+            <td class="poema2">
+                «Si tú me olvidas,
+                te olvido, y si me buscas,
+                no vayas a buscarme.
+                Porque el amor que fue,
+                se va desvaneciendo.»
+            </td>
+            <td class="clase2">
+                por clase: poema2
+            </td>
+        </tr>
+    </table><br>
+    <input type="text" value="Ejemplo"><br><br>
+
+    <h1>formulario</h1>
+ <form>
+            <label id="entrada1">Nombre</label><br>
+            <input type="text"><br>
+            <label id="primerpoema">Digite su contraseña</label><br>
+            <input type="password"><br><br>
+            <label class="entrada2">Area de texto</label><br>
+            <textarea name="" id="areatexto1"></textarea><br>
+    </form>
+</body>
+
+</html>
