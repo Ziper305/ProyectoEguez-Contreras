@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio | José Carlos Egüez Mariscal</title>
+  <!-- Bootstrap 5.3.8 en local -->
+<link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="bg-light">
+
+  <!-- Barra de navegación -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">Portafolio Web I</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuEstudiante">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuEstudiante">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio Grupo</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#perfil">Estudiante 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="#actividades">Actividades (20)</a></li>
+          <li class="nav-item"><a class="nav-link" href="../estudiante2/index.html">Ir a Estudiante 2</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Encabezado / Perfil del Estudiante 1 -->
+  <header id="perfil" class="bg-primary text-white py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <span class="badge bg-light text-primary mb-2">Estudiante 1 · Desarrollo Web I</span>
+          <h1 class="display-5 fw-bold">José Carlos Egüez Mariscal</h1>
+          <p class="lead mt-3 mb-4">
+            Estudiante de Ingeniería y Tecnología en la Universidad Privada del Valle (UNIVALLE). 
+            Este portafolio recopila mi evolución práctica en desarrollo web frontend: desde los 
+            fundamentos de arquitectura cliente-servidor y maquetación semántica en HTML5/CSS3, 
+            hasta el diseño responsivo con Bootstrap 5.3.8, manipulación del DOM con JavaScript 
+            y control de versiones colaborativo en Git y GitHub.
+          </p>
+          <a href="#actividades" class="btn btn-light text-primary fw-semibold me-2">Explorar Actividades</a>
+          <a href="../index.html" class="btn btn-outline-light">Volver al Inicio</a>
+        </div>
+        <div class="col-lg-4 text-center mt-4 mt-lg-0">
+          <div class="card bg-dark text-white border-0 shadow p-4">
+            <h5 class="fw-bold mb-3">Resumen del Semestre</h5>
+            <ul class="list-unstyled text-start mb-0 small">
+              <li class="mb-2"><strong>Unidad 1:</strong> Arquitectura Web, Hosting y Servidores</li>
+              <li class="mb-2"><strong>Unidad 2:</strong> HTML5 Semántico, CSS3 y Tipografía</li>
+              <li class="mb-2"><strong>Unidad 3:</strong> Diseño Responsivo con Bootstrap 5.3.8</li>
+              <li><strong>Unidad 4:</strong> JavaScript, DOM, APIs y Git/GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sección de Actividades -->
+  <main id="actividades" class="container py-5">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 gap-3">
+      <div>
+        <h2 class="fw-bold mb-1">Actividades Realizadas en el Semestre</h2>
+        <p class="text-muted mb-0">Filtra por unidad de aprendizaje o revisa la evolución cronológica.</p>
+      </div>
+      <!-- Botones de filtro JS -->
+      <div class="btn-group flex-wrap" role="group" aria-label="Filtro de unidades">
+        <button type="button" class="btn btn-dark active filtro-btn" data-unidad="todas">Todas (20)</button>
+        <button type="button" class="btn btn-outline-dark filtro-btn" data-unidad="u1">Unidad 1</button>
+        <button type="button" class="btn btn-outline-dark filtro-btn" data-unidad="u2">Unidad 2</button>
+        <button type="button" class="btn btn-outline-dark filtro-btn" data-unidad="u3">Unidad 3</button>
+        <button type="button" class="btn btn-outline-dark filtro-btn" data-unidad="u4">Unidad 4</button>
+      </div>
+    </div>
+
+    <div class="row g-4" id="grid-actividades">
+
+      <!-- ==================== UNIDAD 1 ==================== -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u1">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u1-tarea01-internet-web/captura.png" class="card-img-top" alt="Captura Tarea 1">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-secondary align-self-start mb-2">Unidad 1 · 10 de agosto</span>
+            <h5 class="card-title fw-bold">Tarea 1: Internet y la Web</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Investigación sobre el funcionamiento de Internet, protocolos de comunicación (HTTP/HTTPS), DNS y evolución de la World Wide Web.
+            </p>
+            <a href="actividades/u1-tarea01-internet-web/documento.pdf" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u1">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u1-tarea02-tipos-hosting/captura.png" class="card-img-top" alt="Captura Tarea 2">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-secondary align-self-start mb-2">Unidad 1 · 13 de agosto</span>
+            <h5 class="card-title fw-bold">Tarea 2: Tipos de Hosting Web</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Análisis comparativo entre alojamiento web compartido, hosting dedicado, VPS y sus casos de uso en despliegue de proyectos.
+            </p>
+            <a href="actividades/u1-tarea02-tipos-hosting/documento.pdf" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u1">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u1-tarea03-backend/captura.png" class="card-img-top" alt="Captura Tarea 3">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-secondary align-self-start mb-2">Unidad 1 · 21 de agosto</span>
+            <h5 class="card-title fw-bold">Tarea 3: Arquitectura Backend</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Estudio de los componentes del lado del servidor, lógica de negocio, bases de datos y comunicación con el frontend.
+            </p>
+            <a href="actividades/u1-tarea03-backend/documento.pdf" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u1">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u1-tarea04-servidores-proxy/captura.png" class="card-img-top" alt="Captura Tarea 4">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-secondary align-self-start mb-2">Unidad 1 · 24 de agosto</span>
+            <h5 class="card-title fw-bold">Tarea 4: Tipos de Servidor y Web Proxy</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Informe técnico y presentación sobre servidores web (Apache, Nginx), servidores proxy inverso, caché y balanceo de carga.
+            </p>
+            <a href="actividades/u1-tarea04-servidores-proxy/documento.pdf" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u1">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u1-tarea06-cuestionario-serv/captura.png" class="card-img-top" alt="Captura Tarea 6">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-secondary align-self-start mb-2">Unidad 1 · 3 de septiembre</span>
+            <h5 class="card-title fw-bold">Tarea 6: Cuestionario sobre Servidores</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Resolución de cuestionario técnico evaluando puertos, protocolos, despliegue y administración básica de servidores web.
+            </p>
+            <a href="actividades/u1-tarea06-cuestionario-serv/documento.pdf" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== UNIDAD 2 ==================== -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u2">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u2-tarea05-html-basico/captura.png" class="card-img-top" alt="Captura Tarea 5">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info text-dark align-self-start mb-2">Unidad 2 · 31 de agosto</span>
+            <h5 class="card-title fw-bold">Tarea 5: Primera Página Web e Imágenes</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Primer documento HTML5 con estructura base, encabezados, párrafos e inserción de imágenes locales optimizadas.
+            </p>
+            <a href="actividades/u2-tarea05-html-basico/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u2">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u2-tarea07-estructura-html/captura.png" class="card-img-top" alt="Captura Tarea 7">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info text-dark align-self-start mb-2">Unidad 2 · 11 de septiembre</span>
+            <h5 class="card-title fw-bold">Tarea 7: Estructura Semántica en HTML5</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Implementación de etiquetas estructurales, listas ordenadas/desordenadas, enlaces internos y organización de contenido.
+            </p>
+            <a href="actividades/u2-tarea07-estructura-html/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u2">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u2-tarea08-etiquetas-html/captura.png" class="card-img-top" alt="Captura Tarea 8">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info text-dark align-self-start mb-2">Unidad 2 · 14 de septiembre</span>
+            <h5 class="card-title fw-bold">Tarea 8: Tablas y Formularios HTML</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Desarrollo de tablas estructuradas y formularios interactivos utilizando distintos tipos de entradas y validaciones nativas.
+            </p>
+            <a href="actividades/u2-tarea08-etiquetas-html/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u2">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u2-tarea09-estilos-css/captura.png" class="card-img-top" alt="Captura Tarea 9">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info text-dark align-self-start mb-2">Unidad 2 · 17 de septiembre</span>
+            <h5 class="card-title fw-bold">Tarea 9: Introducción a Hojas de Estilo CSS3</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Aplicación de selectores CSS, modelo de caja (Box Model), colores, márgenes, bordes y separación de estilos externos.
+            </p>
+            <a href="actividades/u2-tarea09-estilos-css/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u2">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u2-tarea10-maquetacion/captura.png" class="card-img-top" alt="Captura Tarea 10">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info text-dark align-self-start mb-2">Unidad 2 · 18 de septiembre</span>
+            <h5 class="card-title fw-bold">Tarea 10: Maquetación y Posicionamiento CSS</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Diseño de bloques visuales y distribución de elementos en página web aplicando propiedades de posicionamiento en CSS.
+            </p>
+            <a href="actividades/u2-tarea10-maquetacion/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u2">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u2-tarea11-tipografia-iconos/captura.jpg" class="card-img-top" alt="Captura Tarea 11">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info text-dark align-self-start mb-2">Unidad 2 · 23 de septiembre</span>
+            <h5 class="card-title fw-bold">Tarea 11: Tipografía e Iconografía Web</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Integración de fuentes tipográficas personalizadas e iconografía vectorial en interfaces HTML5 y CSS3.
+            </p>
+            <a href="actividades/u2-tarea11-tipografia-iconos/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== UNIDAD 3 ==================== -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u3-tarea12-intro-bootstrap/captura.png" class="card-img-top" alt="Captura Tarea 12">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success align-self-start mb-2">Unidad 3 · 9 de octubre</span>
+            <h5 class="card-title fw-bold">Tarea 12: Primeros Pasos con Bootstrap</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Configuración inicial del framework Bootstrap, contenedores, clases utilitarias y sistema básico de columnas.
+            </p>
+            <a href="actividades/u3-tarea12-intro-bootstrap/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u3-tarea13-sitio-bootstrap/captura.png" class="card-img-top" alt="Captura Tarea 13">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success align-self-start mb-2">Unidad 3 · 12 de octubre</span>
+            <h5 class="card-title fw-bold">Tarea 13: Sitio Web Completo (Bootstrap 5.3.8)</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Desarrollo de sitio multipropósito con Bootstrap 5.3.8 local: barra de navegación, carrusel de imágenes, tarjetas y formulario.
+            </p>
+            <a href="actividades/u3-tarea13-sitio-bootstrap/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u3-tarea14-bootstrap-album/captura.png" class="card-img-top" alt="Captura Tarea 14">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success align-self-start mb-2">Unidad 3 · 15 de octubre</span>
+            <h5 class="card-title fw-bold">Tarea 14: Galería Tipo Álbum con Bootstrap</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Construcción de una galería visual responsiva utilizando el sistema de grillas (Grid System) y componentes Card de Bootstrap.
+            </p>
+            <a href="actividades/u3-tarea14-bootstrap-album/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u3-tarea15-componentes-grillas/captura.png" class="card-img-top" alt="Captura Tarea 15">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success align-self-start mb-2">Unidad 3 · 16 de octubre</span>
+            <h5 class="card-title fw-bold">Tarea 15: Responsividad y Sistema de Grillas</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Documentación práctica sobre puntos de quiebre (breakpoints), formas de implementación y componentes reutilizables en Bootstrap.
+            </p>
+            <a href="actividades/u3-tarea15-componentes-grillas/documento.pdf" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== UNIDAD 4 ==================== -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u4-tarea16-selectores-js/captura.png" class="card-img-top" alt="Captura Tarea 16">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-warning text-dark align-self-start mb-2">Unidad 4 · 23 de octubre</span>
+            <h5 class="card-title fw-bold">Tarea 16: Selectores y Manipulación DOM en JS</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Investigación y práctica web sobre selección de elementos HTML (querySelector, getElementById) y eventos en JavaScript.
+            </p>
+            <a href="actividades/u4-tarea16-selectores-js/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u4-tarea17-perfil-profesional/captura.png" class="card-img-top" alt="Captura Tarea 17">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-warning text-dark align-self-start mb-2">Unidad 4 · 5 de noviembre</span>
+            <h5 class="card-title fw-bold">Tarea 17: Sitio Web de Perfil Profesional</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Desarrollo integral de un sitio web personal interactivo combinando estructura HTML5, diseño Bootstrap y scripts JS.
+            </p>
+            <a href="actividades/u4-tarea17-perfil-profesional/index.html" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u4-tarea18-consumo-apis/captura.png" class="card-img-top" alt="Captura Tarea 18">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-warning text-dark align-self-start mb-2">Unidad 4 · 9 de noviembre</span>
+            <h5 class="card-title fw-bold">Tarea 18: Mapas Mentales - Consumo de APIs</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Esquematización de arquitectura REST, formato JSON, peticiones asíncronas con Fetch API y manejo de respuestas HTTP.
+            </p>
+            <a href="actividades/u4-tarea18-consumo-apis/documento.pdf" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u4-tarea19-github-gitlab/githubcaptura.png" class="card-img-top" alt="Captura Tarea 19">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-warning text-dark align-self-start mb-2">Unidad 4 · 16 de noviembre</span>
+            <h5 class="card-title fw-bold">Tarea 19: Repositorios en GitHub y GitLab</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Infografía comparativa y configuración práctica de repositorios remotos en plataformas GitHub y GitLab.
+            </p>
+            <a href="actividades/u4-tarea19-github-gitlab/infografia.jpg" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 actividad-item" data-unidad="u4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="actividades/u4-tarea20-comandos-git/captura.png" class="card-img-top" alt="Captura Tarea 20">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-warning text-dark align-self-start mb-2">Unidad 4 · 20 de noviembre</span>
+            <h5 class="card-title fw-bold">Tarea 20: Guía de Comandos de Control de Versiones Git</h5>
+            <p class="card-text text-muted small flex-grow-1">
+              Documentación técnica de flujo de trabajo con Git: inicialización, commits, ramas (branches), fusiones (merge) y despliegue.
+            </p>
+            <a href="actividades/u4-tarea20-comandos-git/documento.pdf" target="_blank" class="btn btn-primary w-100 mt-2">Vista previa</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p class="mb-1 fw-semibold">José Carlos Egüez Mariscal · Estudiante 1</p>
+      <p class="small text-secondary mb-0">Asignatura: Desarrollo Web I · Ingeniería de Sistemas / Tecnología · 2026</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS en local y script propio -->
+<script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
