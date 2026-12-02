@@ -1,0 +1,59 @@
+#titulo1{
+    color:blue;
+    background-color: cornsilk;
+    font-size: xx-large;
+}
+#titulo2{
+    background-color: aquamarine;
+    font-size: larger;
+    color:indigo;
+}
+#imagen1{
+    background-color: black;
+}
+#imagen2{
+    background-color: blue;
+}
+#imagen3{
+    background-color: red;
+}
+.parrafo1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: large;
+    font-weight: bold;
+    color:darkmagenta;
+    background-color: gold;
+    font-style: oblique;
+}
+.parrafo2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size:xx-large;
+    font-style: italic;
+    color:lightseagreen;
+    background-color:midnightblue;
+    font-weight: lighter;
+}
+.parrafo3{
+    font-family:'Times New Roman', Times, serif;
+    font-size: medium;
+    font-weight:bold;
+    color: crimson;
+    background-color:lightgrey;
+    font-style: italic;
+}
+.parrafo4{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: large;
+    font-weight: bold;
+    color:darkmagenta;
+    background-color: gold;
+    font-style: oblique;
+}
+.parrafo5{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size:xx-large;
+    font-style: italic;
+    color:lightseagreen;
+    background-color:midnightblue;
+    font-weight: lighter;
+}
