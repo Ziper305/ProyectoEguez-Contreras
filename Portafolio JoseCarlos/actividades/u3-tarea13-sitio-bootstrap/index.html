@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AstroExplora - Portal de Astronomía y Ciencias Espaciales | UNIVALLE</title>
+    <!-- vinculo css de bootstrap-->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+  </head>
+  <body class="bg-light">
+
+    <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN (ETIQUETA SEMÁNTICA: header y nav) -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center" href="#inicio">
+            <span>Astro<span class="text-info">Explora</span></span>
+          </a>
+          <!-- Botón hamburguesa para dispositivos móviles -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAstro" aria-controls="navbarAstro" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          
+          <!-- Menú con 5 opciones requeridas -->
+          <div class="collapse navbar-collapse" id="navbarAstro">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#misiones">Misiones Espaciales</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#descubrimientos">Descubrimientos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#tecnologia">Tecnología Cósmica</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contacto">Contacto</a>
+              </li>
+            </ul>
+            <div class="d-flex ms-lg-3">
+              <a href="#contacto" class="btn btn-outline-info btn-sm">Únete a la Misión</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div class="cosmic-gradient-bar"></div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL (ETIQUETA SEMÁNTICA: main) -->
+    <main>
+
+      <!-- SECCIÓN 1: INICIO Y CAROUSEL (5 IMÁGENES LOCALES) -->
+      <section id="inicio" class="py-4">
+        <div class="container">
+          
+          <!-- Encabezado de la Sección -->
+          <div class="row mb-3">
+            <div class="col-12 text-center">
+              <span class="badge bg-primary text-uppercase px-3 py-2 rounded-pill">Portal Científico & Divulgación</span>
+              <h1 class="display-6 fw-bold mt-2">Exploración Espacial y Astronomía Moderna</h1>
+              <p class="text-muted lead fs-6">Descubre los avances más trascendentales de la astrofísica y los nuevos horizontes de la exploración cósmica.</p>
+            </div>
+          </div>
+
+          <!-- Carousel con 5 imágenes en local -->
+          <div class="row justify-content-center">
+            <div class="col-12 col-lg-11">
+              <div id="carouselAstro" class="carousel slide shadow-lg rounded-3 overflow-hidden" data-bs-ride="carousel">
+                <!-- Indicadores de diapositivas (5 opciones) -->
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#carouselAstro" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+                  <button type="button" data-bs-target="#carouselAstro" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+                  <button type="button" data-bs-target="#carouselAstro" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+                  <button type="button" data-bs-target="#carouselAstro" data-bs-slide-to="3" aria-label="Diapositiva 4"></button>
+                  <button type="button" data-bs-target="#carouselAstro" data-bs-slide-to="4" aria-label="Diapositiva 5"></button>
+                </div>
+
+                <!-- Diapositivas (5 imágenes locales) -->
+                <div class="carousel-inner">
+                  <!-- Slide 1 -->
+                  <div class="carousel-item active">
+                    <figure class="m-0">
+                      <img src="img/carousel-1.jpg" class="d-block w-100" alt="Nebulosa de Orión: Vivero Estelar">
+                      <figcaption class="carousel-caption d-none d-md-block">
+                        <h5>Nebulosa de Orión (M42)</h5>
+                        <p>Complejo vivero estelar a 1,344 años luz de la Tierra, donde nacen nuevos soles y sistemas protoplanetarios.</p>
+                      </figcaption>
+                    </figure>
+                  </div>
+                  <!-- Slide 2 -->
+                  <div class="carousel-item">
+                    <figure class="m-0">
+                      <img src="img/carousel-2.jpg" class="d-block w-100" alt="Programa Artemis: Retorno Lunar">
+                      <figcaption class="carousel-caption d-none d-md-block">
+                        <h5>Programa Artemis: Nueva Era Lunar</h5>
+                        <p>Iniciativa internacional para establecer una base sostenible de exploración científica en el polo sur lunar.</p>
+                      </figcaption>
+                    </figure>
+                  </div>
+                  <!-- Slide 3 -->
+                  <div class="carousel-item">
+                    <figure class="m-0">
+                      <img src="img/carousel-3.jpg" class="d-block w-100" alt="Telescopio Espacial James Webb">
+                      <figcaption class="carousel-caption d-none d-md-block">
+                        <h5>Telescopio Espacial James Webb (JWST)</h5>
+                        <p>Observatorio infrarrojo orbital que revela las primeras galaxias formadas tras el Big Bang hace 13.500 millones de años.</p>
+                      </figcaption>
+                    </figure>
+                  </div>
+                  <!-- Slide 4 -->
+                  <div class="carousel-item">
+                    <figure class="m-0">
+                      <img src="img/carousel-4.jpg" class="d-block w-100" alt="Rover Perseverance en Marte">
+                      <figcaption class="carousel-caption d-none d-md-block">
+                        <h5>Rover Perseverance en el Cráter Jezero</h5>
+                        <p>Exploración robótica en el planeta rojo recolectando muestras clave para responder si hubo vida en Marte.</p>
+                      </figcaption>
+                    </figure>
+                  </div>
+                  <!-- Slide 5 -->
+                  <div class="carousel-item">
+                    <figure class="m-0">
+                      <img src="img/carousel-5.jpg" class="d-block w-100" alt="Estación Espacial Internacional">
+                      <figcaption class="carousel-caption d-none d-md-block">
+                        <h5>Estación Espacial Internacional (EEI)</h5>
+                        <p>Laboratorio orbital permanente en órbita terrestre baja que simboliza la cooperación pacífica y científica global.</p>
+                      </figcaption>
+                    </figure>
+                  </div>
+                </div>
+
+                <!-- Controles Anterior / Siguiente -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselAstro" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselAstro" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Siguiente</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN 2: 6 CARDS CON DIFERENTES DATOS CIENTÍFICOS (SISTEMA DE GRILLAS) -->
+      <section id="descubrimientos" class="py-5 bg-white border-top">
+        <div class="container">
+          
+          <div class="row text-center mb-4">
+            <div class="col-12">
+              <span class="badge bg-info text-dark px-3 py-2 rounded-pill">Catálogo de Observaciones</span>
+              <h2 class="fw-bold mt-2">6 Fichas Científicas del Universo</h2>
+              <p class="text-muted">Explora datos técnicos verificados de cuerpos celestes, tecnologías y observatorios de vanguardia.</p>
+            </div>
+          </div>
+
+          <!-- Grilla responsiva de 6 Cards: 1 col en móviles, 2 en tablets, 3 en pantallas grandes -->
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="misiones">
+
+            <!-- Card 1: Próxima Centauri b -->
+            <article class="col">
+              <div class="card h-100 shadow-sm border-0">
+                <img src="img/card-1.jpg" class="card-img-top" alt="Exoplaneta Próxima Centauri b">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-primary">Exoplaneta</span>
+                    <small class="text-muted">Zona Habitable</small>
+                  </div>
+                  <h3 class="card-title h5 text-dark">Próxima Centauri b</h3>
+                  <p class="card-text text-muted small">
+                    Planeta rocoso que orbita la estrella enana roja más cercana a nuestro sistema solar en la constelación de Centauro.
+                  </p>
+                  <!-- Datos técnicos del objeto -->
+                  <div class="stat-box">
+                    <strong>Distancia:</strong> 4.244 años luz (40 billones km)
+                  </div>
+                  <div class="stat-box">
+                    <strong>Masa estimada:</strong> 1.173 masas terrestres
+                  </div>
+                  <div class="stat-box">
+                    <strong>Periodo orbital:</strong> 11.186 días terrestres
+                  </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+                  <a href="#contacto" class="btn btn-outline-primary btn-sm w-100">Consultar Ficha Técnica</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: Sagitario A* -->
+            <article class="col">
+              <div class="card h-100 shadow-sm border-0">
+                <img src="img/card-2.jpg" class="card-img-top" alt="Agujero Negro Sagitario A*">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-danger">Astrofísica</span>
+                    <small class="text-muted">Centro Galáctico</small>
+                  </div>
+                  <h3 class="card-title h5 text-dark">Sagitario A* (Sgr A*)</h3>
+                  <p class="card-text text-muted small">
+                    Agujero negro supermasivo situado en el núcleo gravitacional de nuestra galaxia, la Vía Láctea, rodeado de plasma caliente.
+                  </p>
+                  <!-- Datos técnicos del objeto -->
+                  <div class="stat-box">
+                    <strong>Masa solar:</strong> 4.297 millones de M☉
+                  </div>
+                  <div class="stat-box">
+                    <strong>Distancia al Sol:</strong> ~26,673 años luz
+                  </div>
+                  <div class="stat-box">
+                    <strong>Diámetro del horizonte:</strong> ~24 millones de km
+                  </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+                  <a href="#contacto" class="btn btn-outline-danger btn-sm w-100">Explorar Singularidad</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: Europa -->
+            <article class="col">
+              <div class="card h-100 shadow-sm border-0">
+                <img src="img/card-3.jpg" class="card-img-top" alt="Luna Europa de Júpiter">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-info text-dark">Astrobiología</span>
+                    <small class="text-muted">Satélite Joviano</small>
+                  </div>
+                  <h3 class="card-title h5 text-dark">Europa (Luna de Júpiter)</h3>
+                  <p class="card-text text-muted small">
+                    Uno de los principales candidatos para encontrar vida extraterrestre debido a su inmenso océano salado bajo una capa de hielo.
+                  </p>
+                  <!-- Datos técnicos del objeto -->
+                  <div class="stat-box">
+                    <strong>Corteza de hielo:</strong> 15 a 25 km de espesor
+                  </div>
+                  <div class="stat-box">
+                    <strong>Profundidad oceánica:</strong> 60 a 150 km
+                  </div>
+                  <div class="stat-box">
+                    <strong>Misión en camino:</strong> Europa Clipper (NASA)
+                  </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+                  <a href="#contacto" class="btn btn-outline-info btn-sm w-100">Analizar Biosfera</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4: Radiotelescopio ALMA -->
+            <article class="col" id="tecnologia">
+              <div class="card h-100 shadow-sm border-0">
+                <img src="img/card-4.jpg" class="card-img-top" alt="Observatorio ALMA en Atacama">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-warning text-dark">Observatorios</span>
+                    <small class="text-muted">Interferometría</small>
+                  </div>
+                  <h3 class="card-title h5 text-dark">Observatorio ALMA</h3>
+                  <p class="card-text text-muted small">
+                    El radiotelescopio más potente del planeta, situado en el desierto de Atacama (Chile), operando en longitudes milimétricas.
+                  </p>
+                  <!-- Datos técnicos del objeto -->
+                  <div class="stat-box">
+                    <strong>Altitud de operación:</strong> 5,000 metros (Chajnantor)
+                  </div>
+                  <div class="stat-box">
+                    <strong>Número de antenas:</strong> 66 antenas de alta precisión
+                  </div>
+                  <div class="stat-box">
+                    <strong>Resolución espacial:</strong> 0.01 segundos de arco
+                  </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+                  <a href="#contacto" class="btn btn-outline-warning btn-sm w-100">Ver Frecuencias</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 5: Propulsión Iónica -->
+            <article class="col">
+              <div class="card h-100 shadow-sm border-0">
+                <img src="img/card-5.jpg" class="card-img-top" alt="Propulsión Iónica Espacial">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-success">Ingeniería</span>
+                    <small class="text-muted">Propulsión Deep Space</small>
+                  </div>
+                  <h3 class="card-title h5 text-dark">Propulsión Iónica Avanzada</h3>
+                  <p class="card-text text-muted small">
+                    Motores eléctricos que aceleran iones de xenón a velocidades extremas mediante campos electrostáticos para viajes interplanetarios.
+                  </p>
+                  <!-- Datos técnicos del objeto -->
+                  <div class="stat-box">
+                    <strong>Impulso específico:</strong> 3,100 a 10,000 segundos
+                  </div>
+                  <div class="stat-box">
+                    <strong>Eficiencia de masa:</strong> 10x superior a cohetes químicos
+                  </div>
+                  <div class="stat-box">
+                    <strong>Misiones activas:</strong> BepiColombo, Dawn, DART
+                  </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+                  <a href="#contacto" class="btn btn-outline-success btn-sm w-100">Estudiar Físicas</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 6: Asteroide 16 Psyche -->
+            <article class="col">
+              <div class="card h-100 shadow-sm border-0">
+                <img src="img/card-6.jpg" class="card-img-top" alt="Asteroide 16 Psyche">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-secondary">Recursos Cósmicos</span>
+                    <small class="text-muted">Cinturón de Asteroides</small>
+                  </div>
+                  <h3 class="card-title h5 text-dark">Asteroide Metálico 16 Psyche</h3>
+                  <p class="card-text text-muted small">
+                    Vestigio de un núcleo protoplanetario expuesto compuesto casi en su totalidad por metales pesados como hierro, níquel y oro.
+                  </p>
+                  <!-- Datos técnicos del objeto -->
+                  <div class="stat-box">
+                    <strong>Diámetro medio:</strong> 226 kilómetros
+                  </div>
+                  <div class="stat-box">
+                    <strong>Masa total:</strong> 2.41 × 10¹⁹ kg
+                  </div>
+                  <div class="stat-box">
+                    <strong>Valor mineral teórico:</strong> $10,000 cuatrillones USD
+                  </div>
+                </div>
+                <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+                  <a href="#contacto" class="btn btn-outline-secondary btn-sm w-100">Detalles Geológicos</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 3: FORMULARIO DE CONTACTO (SISTEMA DE GRILLAS) -->
+      <section id="contacto" class="py-5 bg-light border-top">
+        <div class="container">
+          
+          <div class="row justify-content-center mb-4">
+            <div class="col-12 col-md-8 text-center">
+              <span class="badge bg-primary text-uppercase px-3 py-2 rounded-pill">Comunícate con Nosotros</span>
+              <h2 class="fw-bold mt-2">Formulario de Contacto & Consultas</h2>
+              <p class="text-muted">¿Tienes preguntas sobre misiones espaciales, proyectos de investigación o deseas colaborar con nuestro observatorio? Envíanos tu mensaje.</p>
+            </div>
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-12 col-lg-8">
+              
+              <!-- Mensaje de alerta de envío simulado -->
+              <div id="formAlert" class="alert alert-success d-none mb-4 p-3 rounded" style="background-color: #d1e7dd; color: #0f5132; border: 1px solid #badbcc;">
+                <strong>¡Mensaje enviado con éxito!</strong> Nos pondremos en contacto contigo a la brevedad con la información astronómica solicitada.
+              </div>
+
+              <!-- Formulario estructurado con el sistema de grillas -->
+              <div class="card shadow-sm p-4 p-md-5 border-0">
+                <form action="#" method="POST">
+                  
+                  <div class="row g-3">
+                    <!-- Campo: Nombre Completo -->
+                    <div class="col-12 col-md-6">
+                      <label for="nombreCompleto" class="form-label">Nombre y Apellidos <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" id="nombreCompleto" placeholder="Ej. Carlos Mendoza" required>
+                    </div>
+
+                    <!-- Campo: Correo Electrónico -->
+                    <div class="col-12 col-md-6">
+                      <label for="emailContacto" class="form-label">Correo Electrónico <span class="text-danger">*</span></label>
+                      <input type="email" class="form-control" id="emailContacto" placeholder="nombre@univalle.edu" required>
+                    </div>
+
+                    <!-- Campo: Teléfono -->
+                    <div class="col-12 col-md-6">
+                      <label for="telefonoContacto" class="form-label">Teléfono / WhatsApp</label>
+                      <input type="tel" class="form-control" id="telefonoContacto" placeholder="+591 70000000">
+                    </div>
+
+                    <!-- Campo: Asunto o Área de Interés -->
+                    <div class="col-12 col-md-6">
+                      <label for="temaInteres" class="form-label">Tema de Interés <span class="text-danger">*</span></label>
+                      <select class="form-select" id="temaInteres" required>
+                        <option value="" selected disabled>Selecciona una categoría...</option>
+                        <option value="1">Divulgación y Charlas Científicas</option>
+                        <option value="2">Proyectos de Investigación Universitaria</option>
+                        <option value="3">Uso de Telescopios y Equipamiento</option>
+                        <option value="4">Pasantías y Voluntariado Estudiantil</option>
+                        <option value="5">Otro Asunto Académico</option>
+                      </select>
+                    </div>
+
+                    <!-- Campo: Mensaje -->
+                    <div class="col-12">
+                      <label for="mensajeTexto" class="form-label">Mensaje o Consulta Detallada <span class="text-danger">*</span></label>
+                      <textarea class="form-control" id="mensajeTexto" rows="4" placeholder="Describe aquí tu consulta o propuesta de investigación..." required></textarea>
+                    </div>
+
+                    <!-- Checkbox: Suscripción a Boletín -->
+                    <div class="col-12">
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="checkBoletin" checked>
+                        <label class="form-check-label small text-muted" for="checkBoletin">
+                          Deseo suscribirme al boletín mensual de eventos astronómicos y descubrimientos cósmicos.
+                        </label>
+                      </div>
+                    </div>
+
+                    <!-- Botones de Acción -->
+                    <div class="col-12 d-flex gap-2 pt-2">
+                      <input class="btn btn-primary px-4 py-2" type="submit" value="Enviar Mensaje">
+                      <input class="btn btn-outline-secondary px-3 py-2" type="reset" value="Limpiar">
+                    </div>
+
+                  </div>
+                </form>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ETIQUETA SEMÁNTICA: aside (Dato astronómico destacado) -->
+      <aside class="py-4 bg-dark text-white border-top border-secondary">
+        <div class="container text-center">
+          <div class="row justify-content-center">
+            <div class="col-12 col-md-10">
+              <span class="badge bg-info text-dark mb-2">🔭 Dato Astronómico de la Semana</span>
+              <p class="m-0 text-light small">
+                <em>"La luz de la galaxia más lejana observada por el telescopio espacial James Webb (JADES-GS-z14-0) tardó más de 13.400 millones de años en llegar a nuestros detectores, mostrándonos el universo cuando apenas tenía 290 millones de años."</em>
+              </p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+    </main>
+
+    <!-- PIE DE PÁGINA (ETIQUETA SEMÁNTICA: footer con enlaces temáticos y datos del estudiante y materia) -->
+    <footer class="bg-dark text-light pt-5 pb-4 border-top border-secondary">
+      <div class="container">
+        
+        <div class="row g-4">
+          
+          <!-- Columna 1: Información Institucional y Resumen del Sitio -->
+          <div class="col-12 col-md-4">
+            <h5 class="text-info fw-bold mb-3 d-flex align-items-center">
+              <span class="me-2">🚀</span> AstroExplora
+            </h5>
+            <p class="text-muted small">
+              Plataforma académica interactiva desarrollada como proyecto de diseño web responsivo utilizando el framework Bootstrap 5.3 en entorno local, implementando buenas prácticas de semántica HTML5 y grillas.
+            </p>
+            <p class="text-muted small m-0">
+              &copy; 2026 AstroExplora | Universidad del Valle (UNIVALLE). Todos los derechos reservados.
+            </p>
+          </div>
+
+          <!-- Columna 2: Enlaces Referentes al Tema Astronómico -->
+          <div class="col-12 col-md-4">
+            <h5 class="text-white fw-bold mb-3">Enlaces de Interés Científico</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="https://www.nasa.gov/" target="_blank" rel="noopener noreferrer" class="text-muted text-decoration-none small">
+                  🪐 NASA - National Aeronautics and Space Administration
+                </a>
+              </li>
+              <li class="mb-2">
+                <a href="https://www.esa.int/" target="_blank" rel="noopener noreferrer" class="text-muted text-decoration-none small">
+                  🛰️ ESA - Agencia Espacial Europea
+                </a>
+              </li>
+              <li class="mb-2">
+                <a href="https://www.almaobservatory.org/" target="_blank" rel="noopener noreferrer" class="text-muted text-decoration-none small">
+                  📡 Observatorio ALMA (Atacama, Chile)
+                </a>
+              </li>
+              <li class="mb-2">
+                <a href="https://webbtelescope.org/" target="_blank" rel="noopener noreferrer" class="text-muted text-decoration-none small">
+                  🔭 James Webb Space Telescope (STScI)
+                </a>
+              </li>
+              <li class="mb-2">
+                <a href="https://www.iau.org/" target="_blank" rel="noopener noreferrer" class="text-muted text-decoration-none small">
+                  🌌 Unión Astronómica Internacional (IAU)
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Columna 3: Datos del Estudiante y Materia (Requerimiento estricto) -->
+          <div class="col-12 col-md-4">
+            <h5 class="text-warning fw-bold mb-3">Datos del Estudiante y Materia</h5>
+            <div class="p-3 rounded bg-black bg-opacity-50 border border-secondary">
+              <ul class="list-unstyled small m-0">
+                <li class="mb-1 text-light">
+                  <strong class="text-info">Universidad:</strong> Universidad del Valle (UNIVALLE)
+                </li>
+                <li class="mb-1 text-light">
+                  <strong class="text-info">Materia:</strong> Programación Web / Tecnologías de Internet
+                </li>
+                <li class="mb-1 text-light">
+                  <strong class="text-info">Carrera:</strong> Ingeniería de Sistemas / Informática
+                </li>
+                <li class="mb-1 text-light">
+                  <strong class="text-info">Docente:</strong> Edwin Aguilar Verduguez
+                </li>
+                <li class="mb-1 text-light">
+                  <strong class="text-info">Estudiante:</strong> José Carlos Egüez Mariscal
+                </li>
+                <li class="mb-1 text-light">
+                  <strong class="text-info">Correo</strong> emj6003306@est.univalle.edu
+                </li>
+                <li class="text-light">
+                  <strong class="text-info">Gestión:</strong> II - 2026
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <hr class="my-4 border-secondary">
+        
+        <div class="row">
+          <div class="col-12 text-center text-muted small">
+            Sitio web maquetado con Bootstrap 5.3 en local &bull; Sistema de grillas responsivo &bull; Etiquetas semánticas HTML5
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- CODIGO JAVASCRIPT REQUERIDO Y DEL MODELO BASE -->
+    <script>
+        //codigo JS
+        let x = "univalle";
+        console.log("Sistema cargado correctamente para: " + x);
+    </script>
+    <!-- incluye JS de bootstrap en local -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

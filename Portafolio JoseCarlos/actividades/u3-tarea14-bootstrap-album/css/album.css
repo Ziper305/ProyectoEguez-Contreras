@@ -1,0 +1,83 @@
+/* Estilos personalizados para el Álbum de Biodiversidad y Parques de Bolivia */
+.bd-placeholder-img {
+  font-size: 1.125rem;
+  text-anchor: middle;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+@media (min-width: 768px) {
+  .bd-placeholder-img-lg {
+    font-size: 3.5rem;
+  }
+}
+
+.hero-nature {
+  background: linear-gradient(135deg, rgba(24, 76, 48, 0.08) 0%, rgba(20, 110, 80, 0.03) 100%);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+  border-radius: 0.65rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+.card-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  height: 225px;
+  background-color: #212529;
+}
+
+.card-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-img-wrapper img {
+  transform: scale(1.05);
+}
+
+.card-badge-overlay {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.card-title-park {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1e3a29;
+  margin-bottom: 0.35rem;
+}
+
+.card-subtitle-eco {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  color: #287a4c;
+  margin-bottom: 0.65rem;
+}
+
+.footer-academic {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  background-color: #ffffff;
+}
+
+.navbar-brand-eco {
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}

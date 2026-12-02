@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="es" data-bs-theme="auto">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Álbum fotográfico y ficha técnica de los Parques Nacionales y Áreas Protegidas de Bolivia. Tarea U3 Bootstrap Examples.">
+    <meta name="author" content="José Carlos Egüez Mariscal">
+    <title>Bolivia Salvaje · Álbum de Parques Naturales | UNIVALLE</title>
+
+    <!-- Hojas de estilo locales (Requisito: recursos 100% en local) -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/album.css">
+  </head>
+  <body>
+    <!-- ENCABEZADO DESPLEGABLE TIPO DRAWER (Ejemplo Oficial Bootstrap Album) -->
+    <header data-bs-theme="dark">
+      <div class="collapse text-bg-dark" id="navbarHeader">
+        <div class="container">
+          <div class="row">
+            <div class="col-sm-8 col-md-7 py-4">
+              <h4>🌿 Acerca de este Álbum</h4>
+              <p class="text-white-50">
+                Este sitio web es una adaptación del ejemplo <strong>Album de Bootstrap v5.3</strong>, enfocado en los <strong>Parques Nacionales y Áreas Protegidas de Bolivia</strong>. Se seleccionó una temática ambiental y geográfica totalmente distinta al proyecto previo (el cual trató sobre Astronomía y el Sistema Solar), cumpliendo estrictamente con la consigna académica de la materia.
+              </p>
+              <p class="text-white-50 small mb-0">
+                Todos los recursos están vinculados localmente: estilos CSS de Bootstrap, archivo JavaScript compilado e imágenes fotográficas generadas para cada parque.
+              </p>
+            </div>
+            <div class="col-sm-4 offset-md-1 py-4">
+              <h4>📋 Datos Académicos</h4>
+              <ul class="list-unstyled text-white-50 small">
+                <li><strong>Estudiante:</strong> José Carlos Egüez Mariscal</li>
+                <li><strong>Materia:</strong> Programación Web I (Grupo A)</li>
+                <li><strong>Docente:</strong> Heber Zúñiga Morales</li>
+                <li><strong>Carrera:</strong> Ingeniería de Sistemas Informáticos</li>
+                <li><strong>Universidad:</strong> UNIVALLE - Sede Santa Cruz</li>
+                <li><strong>Gestión:</strong> 2 - 2026</li>
+              </ul>
+              <div class="mt-3">
+                <a href="#galeria" class="btn btn-outline-light btn-sm me-1">Ver Galería</a>
+                <button type="button" class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#modalInfoProyecto">Ficha Técnica</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+      <nav class="navbar navbar-dark bg-dark shadow-sm">
+        <div class="container">
+          <a href="#" class="navbar-brand d-flex align-items-center navbar-brand-eco">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" class="me-2" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            <strong>Bolivia Salvaje · Santuarios Naturales</strong>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Alternar navegación">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- SECCIÓN HERO DE PRESENTACIÓN -->
+      <section class="py-5 text-center container hero-nature">
+        <div class="row py-lg-5">
+          <div class="col-lg-8 col-md-10 mx-auto">
+            <span class="badge bg-success px-3 py-2 text-uppercase mb-3">Patrimonio Ecológico de Bolivia</span>
+            <h1 class="fw-bold text-dark display-5">Parques Nacionales & Reservas Naturales</h1>
+            <p class="lead text-body-secondary mt-3">
+              Una travesía fotográfica y documental a través de las 9 áreas protegidas más ricas y diversas de Bolivia. Desde la selva amazónica del Madidi y los tepuis del Noel Kempff, hasta los volcanes del Sajama y las lagunas minerales de Eduardo Avaroa.
+            </p>
+            <p class="mt-4">
+              <a href="#galeria" class="btn btn-success my-2 me-2 px-4 py-2">Explorar Galería</a>
+              <button type="button" class="btn btn-outline-secondary my-2 px-4 py-2" data-bs-toggle="modal" data-bs-target="#modalInfoProyecto">Detalles de la Tarea</button>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN DEL ÁLBUM (GRID RESPONSIVO BOOTSTRAP) -->
+      <div class="album py-5 bg-body-tertiary" id="galeria">
+        <div class="container">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+              <h2 class="h4 fw-bold text-dark mb-0">Colección de Áreas Protegidas</h2>
+              <p class="text-body-secondary small mb-0">9 fichas técnicas con recursos locales integrados</p>
+            </div>
+            <span class="badge bg-dark">9 Destinos Registrados</span>
+          </div>
+
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+            
+        <!-- Card: Parque Nacional Madidi -->
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <div class="card-img-wrapper">
+              <span class="badge bg-success card-badge-overlay">La Paz</span>
+              <img src="img/madidi.jpg" class="card-img-top" alt="Parque Nacional Madidi" loading="lazy">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title-park">Parque Nacional Madidi</h5>
+              <div class="card-subtitle-eco">Amazonía & Yungas</div>
+              <p class="card-text text-body-secondary flex-grow-1">Considerado por National Geographic como una de las reservas con mayor biodiversidad del planeta, abarcando desde cumbres andinas nevadas hasta la selva amazónica virgen.</p>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal-madidi">Ficha</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modal-madidi">Detalles</button>
+                </div>
+                <small class="text-body-secondary fw-semibold">1.895.750 ha</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card: P.N. Noel Kempff Mercado -->
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <div class="card-img-wrapper">
+              <span class="badge bg-primary card-badge-overlay">Santa Cruz</span>
+              <img src="img/noel_kempff.jpg" class="card-img-top" alt="P.N. Noel Kempff Mercado" loading="lazy">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title-park">P.N. Noel Kempff Mercado</h5>
+              <div class="card-subtitle-eco">Escudo Precámbrico</div>
+              <p class="card-text text-body-secondary flex-grow-1">Declarado Patrimonio Natural de la Humanidad por la UNESCO. Destaca por sus gigantescas mesetas aisladas (tepuis) y cataratas monumentales de más de 80 metros de caída.</p>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal-noel_kempff">Ficha</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modal-noel_kempff">Detalles</button>
+                </div>
+                <small class="text-body-secondary fw-semibold">1.523.446 ha</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card: Parque Nacional Amboró -->
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <div class="card-img-wrapper">
+              <span class="badge bg-success card-badge-overlay">Santa Cruz</span>
+              <img src="img/amboro.jpg" class="card-img-top" alt="Parque Nacional Amboró" loading="lazy">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title-park">Parque Nacional Amboró</h5>
+              <div class="card-subtitle-eco">Codo de los Andes</div>
+              <p class="card-text text-body-secondary flex-grow-1">Conocido como el santuario de los helechos arborescentes gigantes. Confluyen cuatro ecosistemas: la Amazonía, el Chaco, los Andes y los Bosques Secos Chiquitanos.</p>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal-amboro">Ficha</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modal-amboro">Detalles</button>
+                </div>
+                <small class="text-body-secondary fw-semibold">637.600 ha</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card: Parque Nacional Torotoro -->
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <div class="card-img-wrapper">
+              <span class="badge bg-warning card-badge-overlay">Potosí</span>
+              <img src="img/torotoro.jpg" class="card-img-top" alt="Parque Nacional Torotoro" loading="lazy">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title-park">Parque Nacional Torotoro</h5>
+              <div class="card-subtitle-eco">Paleontología & Geología</div>
+              <p class="card-text text-body-secondary flex-grow-1">El epicentro paleontológico de Sudamérica. Famoso por albergar miles de huellas fosilizadas de dinosaurios del Cretácico, profundos cañones y cavernas kársticas milenarias.</p>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal-torotoro">Ficha</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modal-torotoro">Detalles</button>
+                </div>
+                <small class="text-body-secondary fw-semibold">16.570 ha</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card: Parque Nacional Sajama -->
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <div class="card-img-wrapper">
+              <span class="badge bg-info card-badge-overlay">Oruro</span>
+              <img src="img/sajama.jpg" class="card-img-top" alt="Parque Nacional Sajama" loading="lazy">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title-park">Parque Nacional Sajama</h5>
+              <div class="card-subtitle-eco">Puna & Volcanes Altoandinos</div>
+              <p class="card-text text-body-secondary flex-grow-1">El primer parque nacional establecido en Bolivia (1939). Custodia el imponente volcán extinto Sajama (6.542 msnm) y los bosques de queñua más altos del mundo.</p>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal-sajama">Ficha</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modal-sajama">Detalles</button>
+                </div>
+                <small class="text-body-secondary fw-semibold">100.200 ha</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card: R.N.F.A. Eduardo Avaroa -->
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <div class="card-img-wrapper">
+              <span class="badge bg-warning card-badge-overlay">Potosí</span>
+              <img src="img/eduardo_avaroa.jpg" class="card-img-top" alt="R.N.F.A. Eduardo Avaroa" loading="lazy">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title-park">R.N.F.A. Eduardo Avaroa</h5>
+              <div class="card-subtitle-eco">Lagos Minerales & Geotermia</div>
+              <p class="card-text text-body-secondary flex-grow-1">El área protegida más visitada del país. Destaca mundialmente por la surrealista Laguna Colorada, aguas termales, formaciones eólicas como el Árbol de Piedra y géiseres activos.</p>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal-eduardo_avaroa">Ficha</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modal-eduardo_avaroa">Detalles</button>
+                </div>
+                <small class="text-body-secondary fw-semibold">714.745 ha</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card: P.N. Kaa-Iya del Gran Chaco -->
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <div class="card-img-wrapper">
+              <span class="badge bg-primary card-badge-overlay">Santa Cruz</span>
+              <img src="img/kaa_iya.jpg" class="card-img-top" alt="P.N. Kaa-Iya del Gran Chaco" loading="lazy">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title-park">P.N. Kaa-Iya del Gran Chaco</h5>
+              <div class="card-subtitle-eco">Bosque Seco Chaqueño</div>
+              <p class="card-text text-body-secondary flex-grow-1">El parque nacional más extenso de Bolivia y el área de bosque seco tropical protegido más grande de Sudamérica. Es reconocido como el santuario definitivo del jaguar.</p>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal-kaa_iya">Ficha</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modal-kaa_iya">Detalles</button>
+                </div>
+                <small class="text-body-secondary fw-semibold">3.441.115 ha</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card: Parque Nacional Carrasco -->
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <div class="card-img-wrapper">
+              <span class="badge bg-success card-badge-overlay">Cochabamba</span>
+              <img src="img/carrasco.jpg" class="card-img-top" alt="Parque Nacional Carrasco" loading="lazy">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title-park">Parque Nacional Carrasco</h5>
+              <div class="card-subtitle-eco">Yungas & Cavernas</div>
+              <p class="card-text text-body-secondary flex-grow-1">Santuario de selva nublada montañosa con profundos desfiladeros, cascadas vírgenes y el famoso sistema de Cavernas del Repechón, hogar del ave nocturna guácharo.</p>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal-carrasco">Ficha</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modal-carrasco">Detalles</button>
+                </div>
+                <small class="text-body-secondary fw-semibold">622.600 ha</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card: Reserva de la Biosfera del Beni -->
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <div class="card-img-wrapper">
+              <span class="badge bg-info card-badge-overlay">Beni</span>
+              <img src="img/beni_biosfera.jpg" class="card-img-top" alt="Reserva de la Biosfera del Beni" loading="lazy">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title-park">Reserva de la Biosfera del Beni</h5>
+              <div class="card-subtitle-eco">Llanuras & Sabanas Inundables</div>
+              <p class="card-text text-body-secondary flex-grow-1">Declarada Reserva de la Biosfera por la UNESCO en 1986. Mosaico hidrológico de islas de bosque, sabanas estacionalmente inundadas y lagunas meándricas ricas en vida acuática.</p>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal-beni_biosfera">Ficha</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modal-beni_biosfera">Detalles</button>
+                </div>
+                <small class="text-body-secondary fw-semibold">135.000 ha</small>
+              </div>
+            </div>
+          </div>
+        </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- MODAL DE INFORMACIÓN DEL PROYECTO ACADÉMICO -->
+    <div class="modal fade" id="modalInfoProyecto" tabindex="-1" aria-labelledby="modalInfoProyectoLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-dark text-white">
+            <h5 class="modal-title" id="modalInfoProyectoLabel">📄 Ficha Técnica del Proyecto (U3 - Bootstrap)</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <h6 class="fw-bold text-success">Verificación de Requisitos Académicos:</h6>
+            <ul class="list-group list-group-flush mb-3 small">
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                <span><strong>Ejemplo de Bootstrap elegido:</strong> Album (v5.3)</span>
+                <span class="badge bg-success">Cumplido</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                <span><strong>Tema nuevo (diferente al anterior):</strong> Parques y Biodiversidad</span>
+                <span class="badge bg-success">Cumplido</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                <span><strong>Recursos en local:</strong> CSS, JS e imágenes en carpetas propias</span>
+                <span class="badge bg-success">Cumplido</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                <span><strong>Interactividad:</strong> Navbar Collapse y Modales informativos</span>
+                <span class="badge bg-success">Cumplido</span>
+              </li>
+            </ul>
+            <div class="p-2 bg-light rounded border text-muted small">
+              <strong>Estudiante:</strong> José Carlos Egüez Mariscal<br>
+              <strong>Universidad Privada del Valle</strong> · Santa Cruz, Bolivia
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODALES INDIVIDUALES PARA CADA PARQUE -->
+    
+    <!-- Modal: Parque Nacional Madidi -->
+    <div class="modal fade" id="modal-madidi" tabindex="-1" aria-labelledby="modalLabel-madidi" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <h5 class="modal-title" id="modalLabel-madidi">🌿 Parque Nacional Madidi</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="img/madidi.jpg" class="img-fluid rounded mb-3 shadow-sm w-100" alt="Parque Nacional Madidi">
+            <h6 class="text-success fw-bold">Amazonía & Yungas · Departamento de La Paz</h6>
+            <p class="text-body-secondary mb-3">Considerado por National Geographic como una de las reservas con mayor biodiversidad del planeta, abarcando desde cumbres andinas nevadas hasta la selva amazónica virgen.</p>
+            <div class="bg-light p-3 rounded border mb-3">
+              <h6 class="fw-bold mb-2 text-dark">Información Ecológica & Geográfica</h6>
+              <ul class="list-unstyled mb-0 small">
+                <li><strong>📍 Ubicación:</strong> Departamento de La Paz, Bolivia</li>
+                <li><strong>📐 Superficie protegida:</strong> 1.895.750 ha</li>
+                <li><strong>⛰️ Gradiente altitudinal:</strong> 180 - 6.000 msnm</li>
+                <li><strong>🐾 Especies representativas:</strong> Jaguar, Oso Jucumari, Guacamayo Verde</li>
+              </ul>
+            </div>
+            <p class="small text-muted mb-0">Madidi alberga más de 1.800 especies de aves, 260 mamíferos y 12.000 variedades de plantas registradas. Es un bastión global para el jaguar y etnias indígenas originarias (Tacana y Tsimane).</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar Ficha</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal: P.N. Noel Kempff Mercado -->
+    <div class="modal fade" id="modal-noel_kempff" tabindex="-1" aria-labelledby="modalLabel-noel_kempff" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <h5 class="modal-title" id="modalLabel-noel_kempff">🌿 P.N. Noel Kempff Mercado</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="img/noel_kempff.jpg" class="img-fluid rounded mb-3 shadow-sm w-100" alt="P.N. Noel Kempff Mercado">
+            <h6 class="text-success fw-bold">Escudo Precámbrico · Departamento de Santa Cruz</h6>
+            <p class="text-body-secondary mb-3">Declarado Patrimonio Natural de la Humanidad por la UNESCO. Destaca por sus gigantescas mesetas aisladas (tepuis) y cataratas monumentales de más de 80 metros de caída.</p>
+            <div class="bg-light p-3 rounded border mb-3">
+              <h6 class="fw-bold mb-2 text-dark">Información Ecológica & Geográfica</h6>
+              <ul class="list-unstyled mb-0 small">
+                <li><strong>📍 Ubicación:</strong> Departamento de Santa Cruz, Bolivia</li>
+                <li><strong>📐 Superficie protegida:</strong> 1.523.446 ha</li>
+                <li><strong>⛰️ Gradiente altitudinal:</strong> 200 - 980 msnm</li>
+                <li><strong>🐾 Especies representativas:</strong> Catarata Arcoiris, Nutria Gigante, Delfín Rosado</li>
+              </ul>
+            </div>
+            <p class="small text-muted mb-0">Ubicado al noreste de Santa Cruz, sobre la Meseta de Caparú. Su aislamiento geográfico conserva bosques amazónicos prístinos y sabanas del Cerrado intactas.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar Ficha</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal: Parque Nacional Amboró -->
+    <div class="modal fade" id="modal-amboro" tabindex="-1" aria-labelledby="modalLabel-amboro" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <h5 class="modal-title" id="modalLabel-amboro">🌿 Parque Nacional Amboró</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="img/amboro.jpg" class="img-fluid rounded mb-3 shadow-sm w-100" alt="Parque Nacional Amboró">
+            <h6 class="text-success fw-bold">Codo de los Andes · Departamento de Santa Cruz</h6>
+            <p class="text-body-secondary mb-3">Conocido como el santuario de los helechos arborescentes gigantes. Confluyen cuatro ecosistemas: la Amazonía, el Chaco, los Andes y los Bosques Secos Chiquitanos.</p>
+            <div class="bg-light p-3 rounded border mb-3">
+              <h6 class="fw-bold mb-2 text-dark">Información Ecológica & Geográfica</h6>
+              <ul class="list-unstyled mb-0 small">
+                <li><strong>📍 Ubicación:</strong> Departamento de Santa Cruz, Bolivia</li>
+                <li><strong>📐 Superficie protegida:</strong> 637.600 ha</li>
+                <li><strong>⛰️ Gradiente altitudinal:</strong> 300 - 3.300 msnm</li>
+                <li><strong>🐾 Especies representativas:</strong> Helechos Gigantes, Pava Copete de Piedra, Ocelote</li>
+              </ul>
+            </div>
+            <p class="small text-muted mb-0">Situado en el nudo biogeográfico 'Codo de los Andes'. Posee más de 800 especies de aves y nacientes de agua dulce fundamentales para el departamento de Santa Cruz.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar Ficha</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal: Parque Nacional Torotoro -->
+    <div class="modal fade" id="modal-torotoro" tabindex="-1" aria-labelledby="modalLabel-torotoro" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <h5 class="modal-title" id="modalLabel-torotoro">🌿 Parque Nacional Torotoro</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="img/torotoro.jpg" class="img-fluid rounded mb-3 shadow-sm w-100" alt="Parque Nacional Torotoro">
+            <h6 class="text-success fw-bold">Paleontología & Geología · Departamento de Potosí</h6>
+            <p class="text-body-secondary mb-3">El epicentro paleontológico de Sudamérica. Famoso por albergar miles de huellas fosilizadas de dinosaurios del Cretácico, profundos cañones y cavernas kársticas milenarias.</p>
+            <div class="bg-light p-3 rounded border mb-3">
+              <h6 class="fw-bold mb-2 text-dark">Información Ecológica & Geográfica</h6>
+              <ul class="list-unstyled mb-0 small">
+                <li><strong>📍 Ubicación:</strong> Departamento de Potosí, Bolivia</li>
+                <li><strong>📐 Superficie protegida:</strong> 16.570 ha</li>
+                <li><strong>⛰️ Gradiente altitudinal:</strong> 1.900 - 3.600 msnm</li>
+                <li><strong>🐾 Especies representativas:</strong> Huellas de Dinosaurio, Paraba Frente Roja, Cavernas</li>
+              </ul>
+            </div>
+            <p class="small text-muted mb-0">Incluye la Caverna de Umajalanta y el majestuoso Cañón del Torotoro con 300 metros de profundidad. Hábitat exclusivo de la paraba frente roja (Ara rubrogenys), en peligro crítico.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar Ficha</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal: Parque Nacional Sajama -->
+    <div class="modal fade" id="modal-sajama" tabindex="-1" aria-labelledby="modalLabel-sajama" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <h5 class="modal-title" id="modalLabel-sajama">🌿 Parque Nacional Sajama</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="img/sajama.jpg" class="img-fluid rounded mb-3 shadow-sm w-100" alt="Parque Nacional Sajama">
+            <h6 class="text-success fw-bold">Puna & Volcanes Altoandinos · Departamento de Oruro</h6>
+            <p class="text-body-secondary mb-3">El primer parque nacional establecido en Bolivia (1939). Custodia el imponente volcán extinto Sajama (6.542 msnm) y los bosques de queñua más altos del mundo.</p>
+            <div class="bg-light p-3 rounded border mb-3">
+              <h6 class="fw-bold mb-2 text-dark">Información Ecológica & Geográfica</h6>
+              <ul class="list-unstyled mb-0 small">
+                <li><strong>📍 Ubicación:</strong> Departamento de Oruro, Bolivia</li>
+                <li><strong>📐 Superficie protegida:</strong> 100.200 ha</li>
+                <li><strong>⛰️ Gradiente altitudinal:</strong> 4.200 - 6.542 msnm</li>
+                <li><strong>🐾 Especies representativas:</strong> Nevado Sajama, Queñua, Vicuña, Quirquincho</li>
+              </ul>
+            </div>
+            <p class="small text-muted mb-0">Alberga géiseres termales geotérmicos, bofedales altoandinos donde pastan miles de vicuñas protegidas y lagunas glaciales con colonias de flamencos andinos.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar Ficha</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal: R.N.F.A. Eduardo Avaroa -->
+    <div class="modal fade" id="modal-eduardo_avaroa" tabindex="-1" aria-labelledby="modalLabel-eduardo_avaroa" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <h5 class="modal-title" id="modalLabel-eduardo_avaroa">🌿 R.N.F.A. Eduardo Avaroa</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="img/eduardo_avaroa.jpg" class="img-fluid rounded mb-3 shadow-sm w-100" alt="R.N.F.A. Eduardo Avaroa">
+            <h6 class="text-success fw-bold">Lagos Minerales & Geotermia · Departamento de Potosí</h6>
+            <p class="text-body-secondary mb-3">El área protegida más visitada del país. Destaca mundialmente por la surrealista Laguna Colorada, aguas termales, formaciones eólicas como el Árbol de Piedra y géiseres activos.</p>
+            <div class="bg-light p-3 rounded border mb-3">
+              <h6 class="fw-bold mb-2 text-dark">Información Ecológica & Geográfica</h6>
+              <ul class="list-unstyled mb-0 small">
+                <li><strong>📍 Ubicación:</strong> Departamento de Potosí, Bolivia</li>
+                <li><strong>📐 Superficie protegida:</strong> 714.745 ha</li>
+                <li><strong>⛰️ Gradiente altitudinal:</strong> 4.200 - 5.400 msnm</li>
+                <li><strong>🐾 Especies representativas:</strong> Laguna Colorada, Flamenco de James, Árbol de Piedra</li>
+              </ul>
+            </div>
+            <p class="small text-muted mb-0">Protege las colonias reproductivas más grandes de tres especies de flamencos andinos (James, Andino y Chileno). Sitio Ramsar de importancia internacional.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar Ficha</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal: P.N. Kaa-Iya del Gran Chaco -->
+    <div class="modal fade" id="modal-kaa_iya" tabindex="-1" aria-labelledby="modalLabel-kaa_iya" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <h5 class="modal-title" id="modalLabel-kaa_iya">🌿 P.N. Kaa-Iya del Gran Chaco</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="img/kaa_iya.jpg" class="img-fluid rounded mb-3 shadow-sm w-100" alt="P.N. Kaa-Iya del Gran Chaco">
+            <h6 class="text-success fw-bold">Bosque Seco Chaqueño · Departamento de Santa Cruz</h6>
+            <p class="text-body-secondary mb-3">El parque nacional más extenso de Bolivia y el área de bosque seco tropical protegido más grande de Sudamérica. Es reconocido como el santuario definitivo del jaguar.</p>
+            <div class="bg-light p-3 rounded border mb-3">
+              <h6 class="fw-bold mb-2 text-dark">Información Ecológica & Geográfica</h6>
+              <ul class="list-unstyled mb-0 small">
+                <li><strong>📍 Ubicación:</strong> Departamento de Santa Cruz, Bolivia</li>
+                <li><strong>📐 Superficie protegida:</strong> 3.441.115 ha</li>
+                <li><strong>⛰️ Gradiente altitudinal:</strong> 200 - 400 msnm</li>
+                <li><strong>🐾 Especies representativas:</strong> Jaguar, Guanaco Chaqueño, Armadillo Gigante</li>
+              </ul>
+            </div>
+            <p class="small text-muted mb-0">Administrado en conjunto con las comunidades indígenas guaraníes, ayoreode y chiquitanas. Alberga la mayor densidad poblacional de felinos mayores del continente.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar Ficha</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal: Parque Nacional Carrasco -->
+    <div class="modal fade" id="modal-carrasco" tabindex="-1" aria-labelledby="modalLabel-carrasco" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <h5 class="modal-title" id="modalLabel-carrasco">🌿 Parque Nacional Carrasco</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="img/carrasco.jpg" class="img-fluid rounded mb-3 shadow-sm w-100" alt="Parque Nacional Carrasco">
+            <h6 class="text-success fw-bold">Yungas & Cavernas · Departamento de Cochabamba</h6>
+            <p class="text-body-secondary mb-3">Santuario de selva nublada montañosa con profundos desfiladeros, cascadas vírgenes y el famoso sistema de Cavernas del Repechón, hogar del ave nocturna guácharo.</p>
+            <div class="bg-light p-3 rounded border mb-3">
+              <h6 class="fw-bold mb-2 text-dark">Información Ecológica & Geográfica</h6>
+              <ul class="list-unstyled mb-0 small">
+                <li><strong>📍 Ubicación:</strong> Departamento de Cochabamba, Bolivia</li>
+                <li><strong>📐 Superficie protegida:</strong> 622.600 ha</li>
+                <li><strong>⛰️ Gradiente altitudinal:</strong> 280 - 4.700 msnm</li>
+                <li><strong>🐾 Especies representativas:</strong> Guácharos, Oso de Anteojos, Orquídeas Endémicas</li>
+              </ul>
+            </div>
+            <p class="small text-muted mb-0">Forma un corredor biológico continuo vital junto al P.N. Amboró. Sus densas selvas albergan más de 3.000 especies vegetales y refugian al amenazado oso de anteojos.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar Ficha</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal: Reserva de la Biosfera del Beni -->
+    <div class="modal fade" id="modal-beni_biosfera" tabindex="-1" aria-labelledby="modalLabel-beni_biosfera" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <h5 class="modal-title" id="modalLabel-beni_biosfera">🌿 Reserva de la Biosfera del Beni</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="img/beni_biosfera.jpg" class="img-fluid rounded mb-3 shadow-sm w-100" alt="Reserva de la Biosfera del Beni">
+            <h6 class="text-success fw-bold">Llanuras & Sabanas Inundables · Departamento de Beni</h6>
+            <p class="text-body-secondary mb-3">Declarada Reserva de la Biosfera por la UNESCO en 1986. Mosaico hidrológico de islas de bosque, sabanas estacionalmente inundadas y lagunas meándricas ricas en vida acuática.</p>
+            <div class="bg-light p-3 rounded border mb-3">
+              <h6 class="fw-bold mb-2 text-dark">Información Ecológica & Geográfica</h6>
+              <ul class="list-unstyled mb-0 small">
+                <li><strong>📍 Ubicación:</strong> Departamento de Beni, Bolivia</li>
+                <li><strong>📐 Superficie protegida:</strong> 135.000 ha</li>
+                <li><strong>⛰️ Gradiente altitudinal:</strong> 170 - 220 msnm</li>
+                <li><strong>🐾 Especies representativas:</strong> Paraba Barba Azul, Ciervo de los Pantanos, Caimán Negro</li>
+              </ul>
+            </div>
+            <p class="small text-muted mb-0">Hábitat crítico de la emblemática paraba barba azul (Ara glaucogularis), endémica exclusiva de los llanos de Moxos en Bolivia y símbolo de conservación internacional.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar Ficha</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="text-body-secondary py-5 footer-academic">
+      <div class="container">
+        <p class="float-end mb-1">
+          <a href="#" class="btn btn-outline-success btn-sm">↑ Volver arriba</a>
+        </p>
+        <p class="mb-1 text-dark fw-semibold">
+          Bolivia Salvaje · Álbum de Biodiversidad y Parques Nacionales
+        </p>
+        <p class="mb-1 small">
+          Proyecto académico desarrollado para la materia <strong>Programación Web I (Grupo A)</strong> - Docente: Heber Zúñiga Morales.
+        </p>
+        <p class="mb-0 text-muted small">
+          Estudiante: <strong>José Carlos Egüez Mariscal</strong> · Universidad Privada del Valle (UNIVALLE) · Gestión 2-2026.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Script local compilado de Bootstrap (Requisito: recursos en local) -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
