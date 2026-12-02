@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es" data-bs-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Álbum de Flores · Programación Web</title>
+
+  <!-- Bootstrap 5.3 (local) -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #8e2a5b 0%, #d9577f 55%, #f2a65a 100%);
+      color: #fff;
+    }
+    .card img { height: 240px; object-fit: cover; }
+    .card-title { font-weight: 600; }
+    .datos li { padding: .15rem 0; }
+  </style>
+</head>
+<body>
+
+<header data-bs-theme="dark">
+  <div class="navbar navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a href="#" class="navbar-brand d-flex align-items-center">
+        <strong>Álbum de Flores</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarHeader"
+              aria-controls="navbarHeader" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </div>
+  <div class="collapse bg-dark" id="navbarHeader">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-8 col-md-7 py-4">
+          <h4>Acerca de</h4>
+          <p class="text-body-secondary">Galería de flores muy conocidas por su belleza y colorido, presentada
+            con el ejemplo <em>Album</em> de Bootstrap 5.3.</p>
+        </div>
+        <div class="col-sm-4 offset-md-1 py-4">
+          <h4>Datos del estudiante</h4>
+          <ul class="list-unstyled datos">
+            <li><strong>Estudiante:</strong> Andrea Contreras Gallo</li>
+            <li><strong>Materia:</strong> Programación Web</li>
+            <li><strong>Gestión:</strong> 2/2026</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero py-5 text-center">
+    <div class="row py-lg-5">
+      <div class="col-lg-6 col-md-8 mx-auto">
+        <h1 class="fw-light">Álbum de flores</h1>
+        <p class="lead">Una colección de flores para admirar: girasoles, lirios, claveles, rosas, tulipanes,
+          azahar, peonías y orquídeas.</p>
+        <p class="mb-1"><strong>Estudiante:</strong> Andrea Contreras Gallo</p>
+        <p class="mb-1"><strong>Materia:</strong> Programación Web</p>
+        <p class="mb-3"><strong>Gestión:</strong> 2/2026</p>
+        <p>
+          <a href="#galeria" class="btn btn-light my-2">Ver galería</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="album py-5 bg-body-tertiary" id="galeria">
+    <div class="container">
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
+
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <img src="img/girasol.jpg" class="card-img-top" alt="Girasol">
+            <div class="card-body">
+              <h5 class="card-title">Girasol</h5>
+              <p class="card-text">Sigue la luz del sol durante el día. Sus pétalos amarillos rodean un centro oscuro lleno de semillas.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Editar</button>
+              </div>
+              <small class="text-body-secondary">Verano</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <img src="img/lirio.jpg" class="card-img-top" alt="Lirio">
+            <div class="card-body">
+              <h5 class="card-title">Lirio</h5>
+              <p class="card-text">Flor grande y elegante, de pétalos largos y aroma intenso; muy usada en ramos.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Editar</button>
+              </div>
+              <small class="text-body-secondary">Elegancia</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <img src="img/clavel.jpg" class="card-img-top" alt="Clavel">
+            <div class="card-body">
+              <h5 class="card-title">Clavel</h5>
+              <p class="card-text">De pétalos ondulados y bordes rizados, es una de las flores de corte más populares.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Editar</button>
+              </div>
+              <small class="text-body-secondary">Ornamental</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <img src="img/rosa.jpg" class="card-img-top" alt="Rosas">
+            <div class="card-body">
+              <h5 class="card-title">Rosa</h5>
+              <p class="card-text">Símbolo del amor y la belleza. Se cultiva en una gran variedad de colores.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Editar</button>
+              </div>
+              <small class="text-body-secondary">Clásica</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <img src="img/tulipan.jpg" class="card-img-top" alt="Tulipanes">
+            <div class="card-body">
+              <h5 class="card-title">Tulipán</h5>
+              <p class="card-text">Flor de primavera con forma de copa; forma campos llenos de color.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Editar</button>
+              </div>
+              <small class="text-body-secondary">Primavera</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <img src="img/azahar.jpg" class="card-img-top" alt="Azahar">
+            <div class="card-body">
+              <h5 class="card-title">Azahar</h5>
+              <p class="card-text">Pequeñas flores blancas de aroma dulce, asociadas a los cítricos.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Editar</button>
+              </div>
+              <small class="text-body-secondary">Aromática</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <img src="img/peonia.jpg" class="card-img-top" alt="Peonías">
+            <div class="card-body">
+              <h5 class="card-title">Peonía</h5>
+              <p class="card-text">Flor voluminosa de pétalos suaves y centro dorado; florece al inicio del verano.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Editar</button>
+              </div>
+              <small class="text-body-secondary">Jardín</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100">
+            <img src="img/orquidea.jpg" class="card-img-top" alt="Orquídea">
+            <div class="card-body">
+              <h5 class="card-title">Orquídea</h5>
+              <p class="card-text">Familia enorme y exótica; sus flores tienen formas y colores muy llamativos.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary">Editar</button>
+              </div>
+              <small class="text-body-secondary">Exótica</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="text-body-secondary py-5">
+  <div class="container">
+    <p class="float-end mb-1">
+      <a href="#">Volver arriba</a>
+    </p>
+    <p class="mb-1">Álbum de flores · Ejemplo basado en Bootstrap 5.3</p>
+    <p class="mb-0">Estudiante: Andrea Contreras Gallo · Materia: Programación Web · Gestión: 2/2026</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS (local) -->
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

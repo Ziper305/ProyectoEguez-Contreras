@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--colocamos el vinculo al css de bootstrap-->
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+   <!-- ENCABEZADO + NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#inicio">Brad Pitt</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                    aria-expanded="false" aria-label="Mostrar menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#biografia">Biografía</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#peliculas">Películas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main style="padding-top: 56px;">
+
+        <!-- CAROUSEL -->
+        <section id="inicio">
+            <div id="carouselBrad" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselBrad" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imagen 1"></button>
+                    <button type="button" data-bs-target="#carouselBrad" data-bs-slide-to="1" aria-label="Imagen 2"></button>
+                    <button type="button" data-bs-target="#carouselBrad" data-bs-slide-to="2" aria-label="Imagen 3"></button>
+                    <button type="button" data-bs-target="#carouselBrad" data-bs-slide-to="3" aria-label="Imagen 4"></button>
+                    <button type="button" data-bs-target="#carouselBrad" data-bs-slide-to="4" aria-label="Imagen 5"></button>
+                </div>
+                <div class="carousel-inner">
+                    <figure class="carousel-item active mb-0">
+                        <img src="alfombra.webp" class="d-block w-100" alt="Brad Pitt en una alfombra roja">
+                        <figcaption class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h2>Brad Pitt</h2>
+                            <p>Actor y productor estadounidense.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="carousel-item mb-0">
+                        <img src="n.webp" class="d-block w-100" alt="Brad Pitt en Fight Club">
+                        <figcaption class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h2>Fight Club</h2>
+                            <p>Uno de sus papeles más icónicos (1999).</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="carousel-item mb-0">
+                        <img src="i.webp" class="d-block w-100" alt="Brad Pitt en Ocean's Eleven">
+                        <figcaption class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h2>Ocean's Eleven</h2>
+                            <p>Rusty Ryan en la saga de Steven Soderbergh.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="carousel-item mb-0">
+                        <img src="OIP.webp" class="d-block w-100" alt="Brad Pitt en Once Upon a Time in Hollywood">
+                        <figcaption class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h2>Once Upon a Time in Hollywood</h2>
+                            <p>Papel con el que ganó su Oscar como actor.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="carousel-item mb-0">
+                        <img src="l.webp" class="d-block w-100" alt="Brad Pitt en F1">
+                        <figcaption class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h2>F1</h2>
+                            <p>Uno de sus proyectos más recientes (2025).</p>
+                        </figcaption>
+                    </figure>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselBrad" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselBrad" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- CARDS -->
+        <section id="biografia" class="container py-5">
+            <header class="text-center mb-4">
+                <h1 class="display-5 fw-bold">Brad Pitt y su carrera</h1>
+                <p class="lead text-body-secondary">Seis datos clave sobre el actor y las películas que realizó.</p>
+            </header>
+
+            <div class="row g-4" id="peliculas">
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <header class="card-header fw-semibold">Biografía</header>
+                        <div class="card-body">
+                            <h2 class="n.webp">William Bradley Pitt</h2>
+                            <p class="card-text">Nació el 18 de diciembre de 1963 en Shawnee, Oklahoma (EE. UU.). Estudió periodismo en la Universidad de Missouri antes de mudarse a Los Ángeles para dedicarse a la actuación.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <header class="card-header fw-semibold">Inicios</header>
+                        <div class="card-body">
+                            <h2 class="card-title h5">Del papel secundario a la fama</h2>
+                            <p class="card-text">Tras varios papeles en televisión, su gran salto llegó con <em>Thelma &amp; Louise</em> (1991) y <em>Entrevista con el vampiro</em> (1994), que lo consolidaron como estrella de Hollywood.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <header class="card-header fw-semibold">Películas destacadas</header>
+                        <div class="card-body">
+                            <h2 class="card-title h5">Su filmografía</h2>
+                            <ul class="mb-0">
+                                <li><em>Se7en</em> (1995)</li>
+                                <li><em>Fight Club</em> (1999)</li>
+                                <li><em>Ocean's Eleven</em> (2001)</li>
+                                <li><em>Troya</em> (2004)</li>
+                                <li><em>Bastardos sin gloria</em> (2009)</li>
+                                <li><em>Moneyball</em> (2011)</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <header class="card-header fw-semibold">Premios</header>
+                        <div class="card-body">
+                            <h2 class="card-title h5">Reconocimientos</h2>
+                            <p class="card-text">Ganó el Óscar a Mejor actor de reparto por <em>Once Upon a Time in Hollywood</em> (2019) y, como productor, el Óscar a Mejor película por <em>12 años de esclavitud</em> (2013). También ha recibido Globos de Oro.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <header class="card-header fw-semibold">Producción</header>
+                        <div class="card-body">
+                            <h2 class="card-title h5">Plan B Entertainment</h2>
+                            <p class="card-text">En 2001 cofundó la productora Plan B Entertainment, detrás de títulos como <em>The Departed</em>, <em>La gran apuesta</em> y <em>Moonlight</em>.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <header class="card-header fw-semibold">Proyectos recientes</header>
+                        <div class="card-body">
+                            <h2 class="card-title h5">Nuevos papeles</h2>
+                            <p class="card-text">Entre sus trabajos más recientes están <em>Bullet Train</em> (2022), <em>Babylon</em> (2022) y <em>F1</em> (2025), donde interpreta a un piloto veterano de Fórmula 1.</p>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- GALERIA (referencia en el menu) -->
+        <section id="galeria" class="bg-body-tertiary py-5">
+            <div class="container text-center">
+                <h2 class="fw-bold">Galería</h2>
+                <p class="mb-0">Las imágenes de la galería se muestran en el carrusel de la parte superior de la página.</p>
+            </div>
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <section id="contacto" class="container py-5">
+            <header class="text-center mb-4">
+                <h2 class="fw-bold">Contacto</h2>
+                <p class="text-body-secondary">¿Quieres dejar un comentario sobre Brad Pitt o sus películas?</p>
+            </header>
+
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10 col-lg-8">
+                    <form class="needs-validation" novalidate>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="nombre" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre" required>
+                                <div class="invalid-feedback">Ingresa tu nombre.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" placeholder="nombre@correo.com" required>
+                                <div class="invalid-feedback">Ingresa un correo válido.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="telefono" class="form-label">Teléfono</label>
+                                <input type="tel" class="form-control" id="telefono">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="pelicula" class="form-label">Película favorita</label>
+                                <select class="form-select" id="pelicula" required>
+                                    <option value="" selected disabled>Selecciona una...</option>
+                                    <option>Se7en</option>
+                                    <option>Fight Club</option>
+                                    <option>Ocean's Eleven</option>
+                                    <option>Troya</option>
+                                    <option>Bastardos sin gloria</option>
+                                    <option>Moneyball</option>
+                                    <option>Otra</option>
+                                </select>
+                                <div class="invalid-feedback">Selecciona una opción.</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+                                <div class="invalid-feedback">Escribe tu mensaje.</div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="acepto" required>
+                                    <label class="form-check-label" for="acepto">Acepto el envío de mis datos</label>
+                                    <div class="invalid-feedback">Debes aceptar para continuar.</div>
+                                </div>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-dark px-5">Enviar</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="bg-dark text-light pt-4 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <section class="col-12 col-md-6">
+                    <h2 class="h5">Enlaces de interés</h2>
+                    <ul class="list-unstyled mb-0">
+                        <li><a class="link-light" href="https://www.imdb.com/name/nm0000093/" target="_blank" rel="noopener">Brad Pitt en IMDb</a></li>
+                        <li><a class="link-light" href="https://es.wikipedia.org/wiki/Brad_Pitt" target="_blank" rel="noopener">Brad Pitt en Wikipedia</a></li>
+                        <li><a class="link-light" href="https://planbentertainment.com/" target="_blank" rel="noopener">Plan B Entertainment</a></li>
+                        <li><a class="link-light" href="https://www.oscars.org/" target="_blank" rel="noopener">Academia de Hollywood (Óscar)</a></li>
+                    </ul>
+                </section>
+                <section class="col-12 col-md-6">
+                    <h2 class="h5">Datos del estudiante</h2>
+                    <address class="mb-0">
+                        <strong>Estudiante:</strong> Andrea Contreras Gallo<br>
+                        <strong>Materia:</strong> Programación web<br>
+                        <strong>Universidad:</strong> Univalle<br>
+                        <strong>Gestión:</strong> 2026
+                    </address>
+                </section>
+            </div>
+            <hr class="border-secondary">
+            <p class="text-center small mb-0">&copy; 2026 - Página con fines académicos.</p>
+        </div>
+    </footer>
+
+    <!--Colocamos el vinculo al js de bootsrtap-->
+    <!--Utilizamos la etiqueta script:-->
+    <script>
+        //aqui codigo javascript
+        let x = "univalle";
+
+        // Validacion de Bootstrap para el formulario de contacto
+        const formularios = document.querySelectorAll('.needs-validation');
+        formularios.forEach(function (formulario) {
+            formulario.addEventListener('submit', function (evento) {
+                if (!formulario.checkValidity()) {
+                    evento.preventDefault();
+                    evento.stopPropagation();
+                }
+                formulario.classList.add('was-validated');
+            });
+        });
+    </script>
+    <!--Incluir js externo con src-->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
