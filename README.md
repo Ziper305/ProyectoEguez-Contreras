@@ -1,8 +1,8 @@
 # Portafolio Digital - Programación Web I
 Proyecto final de la asignatura **Programación Web I** Universidad Privada del Valle - UNIVALLE, gestión 2026, desarrollado de forma colaborativa mediante control de versiones en Git y GitHub.
 
-## Enlace al Sitio Publicado (GitHub Pages)
-Aún pendiente
+## Enlace al Sitio Publicado
+https://ziper305.github.io/ProyectoEguez-Contreras/
 ## Integrantes del Grupo
 1. **Estudiante 1:** José Carlos Egüez Mariscal (`Portafolio JoseCarlos/`)
 2. **Estudiante 2:** Andrea Contreras Gallo (`Portafolio Contreras/`)
