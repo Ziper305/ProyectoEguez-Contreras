@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolios Digitales - Programación Web I</title>
+  <!-- Bootstrap 5.3.9 en local (mismo nivel que este index.html) -->
+  <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+  <style>
+    .hero-section {
+      background: linear-gradient(135deg, #0d6efd 0%, #0a2540 100%);
+    }
+    .student-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .student-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15) !important;
+    }
+    .avatar-circle {
+      width: 72px;
+      height: 72px;
+      font-size: 1.5rem;
+    }
+  </style>
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <!-- Barra de navegación principal -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Portafolios</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="Portafolio JoseCarlos/index.html">José Carlos</a></li>
+          <li class="nav-item"><a class="nav-link" href="Portafolio Contreras/index.html">Andrea</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Encabezado principal del portafolio grupal -->
+  <header class="hero-section text-white py-5">
+    <div class="container py-4 text-center">
+      <span class="badge bg-light text-primary fw-semibold mb-3 px-3 py-2">
+        Proyecto Final · Programación Web I (2026)
+      </span>
+      <h1 class="display-4 fw-bold mb-3">Portafolio Digital de Programación Web I</h1>
+      <p class="lead mx-auto mb-4" style="max-width: 760px;">
+        Esta página web es una ecopilación colaborativa de prácticas, investigaciones y proyectos desarrollados durante 
+        el semestre en la Universidad Privada del Valle (UNIVALLE). Este repositorio refleja nuestra 
+        evolución técnica desde la arquitectura web y el marcado semántico en HTML5, pasando por 
+        estilos CSS3 y diseño responsivo con Bootstrap 5.3.9, hasta la programación interactiva 
+        con JavaScript y el control de versiones en GitHub.
+      </p>
+      <div class="d-flex justify-content-center gap-2 flex-wrap">
+        <span class="badge bg-dark border border-secondary px-3 py-2">HTML5</span>
+        <span class="badge bg-dark border border-secondary px-3 py-2">CSS3</span>
+        <span class="badge bg-dark border border-secondary px-3 py-2">Bootstrap 5.3.9</span>
+        <span class="badge bg-dark border border-secondary px-3 py-2">JavaScript</span>
+        <span class="badge bg-dark border border-secondary px-3 py-2">Git & GitHub Pages</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sección de tarjetas de los dos integrantes -->
+  <main id="integrantes" class="container my-5 flex-grow-1">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Integrantes del Equipo</h2>
+      <p class="text-muted">Selecciona un integrante para explorar sus actividades individuales del semestre.</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Tarjeta Estudiante 1 -->
+      <div class="col-md-6 col-lg-5">
+        <div class="card h-100 border-0 shadow-sm student-card p-3">
+          <div class="card-body d-flex flex-column text-center">
+            <div class="avatar-circle bg-primary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold mx-auto mb-3">
+              JC
+            </div>
+            <span class="badge bg-primary-subtle text-primary align-self-center mb-2">Estudiante 1</span>
+            <h3 class="card-title h4 fw-bold">José Carlos Egüez Mariscal</h3>
+            <p class="card-text text-muted small mt-2 mb-4 flex-grow-1">
+              Portafolio individual con 20 actividades organizadas en 4 unidades: fundamentos de servidores y hosting, 
+              maquetación HTML5/CSS3, sitios responsivos con Bootstrap 5.3.9, manipulación del DOM con JavaScript y Git.
+            </p>
+            <a href="Portafolio JoseCarlos/index.html" class="btn btn-primary btn-lg w-100 fw-semibold">
+              Ver mis trabajos
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta Estudiante 2 -->
+      <div class="col-md-6 col-lg-5">
+        <div class="card h-100 border-0 shadow-sm student-card p-3">
+          <div class="card-body d-flex flex-column text-center">
+            <div class="avatar-circle bg-dark text-white rounded-circle d-flex align-items-center justify-content-center fw-bold mx-auto mb-3">
+              AC
+            </div>
+            <span class="badge bg-secondary-subtle text-dark align-self-center mb-2">Estudiante 2</span>
+            <h3 class="card-title h4 fw-bold">Andrea Contreras Gallo</h3>
+            <p class="card-text text-muted small mt-2 mb-4 flex-grow-1">
+              Portafolio individual con las prácticas, ejercicios de laboratorio y proyectos desarrollados 
+              durante el semestre en la asignatura Programación Web I.
+            </p>
+            <!-- Verificar que el nombre de carpeta coincida con el que suba tu compañero -->
+            <a href="Portafolio Contreras/index.html" class="btn btn-dark btn-lg w-100 fw-semibold">
+              Ver mis trabajos
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="bg-dark text-white text-center py-4 mt-auto">
+    <div class="container">
+      <p class="mb-1 fw-semibold">Proyecto Final · Programación Web I</p>
+      <p class="small text-secondary mb-0">
+        Integrantes: José Carlos Egüez Mariscal & Andrea Contreras Gallo · Universidad Privada del Valle (UNIVALLE) · 2026
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS en local -->
+  <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<!--* **Sitio Web en vivo:** `https://TU-USUARIO.github.io/ProyectoEguez-Contreras/` *(actualizar tras activar GitHub Pages)*
+--pa mas de un rato servirá
